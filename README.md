@@ -146,7 +146,7 @@ La source de données d'origine n'a pas pu être identifiée avec certitude à p
 
 ## Auteur
 
-Projet de Business Intelligence réalisé avec **Microsoft Power BI**.
+Projet de Business Intelligence réalisé avec **Microsoft Power BI** Par **Josias Nteme**.
 
 ---
 
